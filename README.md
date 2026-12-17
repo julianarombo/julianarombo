@@ -18,7 +18,7 @@ Looking back, analytics kept finding me no matter what job I took.
 | DOST – PCHRD | Government research analyst | Ran bibliometric analyses to gauge a grad student's odds of landing a research grant |
 | CloudKitchens | Onboarding associate | Built post-sales reports and dashboards as a scaled ops and support analytics associate |
 | dbt Labs | Senior Analytics Engineer | Finally made it official |
-| Fivetran | Analytics Engineer | Building dbt packages for everyone else |
+| Fivetran | Senior Analytics Engineer | Building dbt packages for everyone else |
 
 ## Why dbt clicked for me
 
