@@ -44,7 +44,6 @@ dbt answered all four. Modular SQL replaced copy-paste chaos, version control an
 - My mantra: *maximize the moment, seize the opportunity*
 - I begin with the end in mind. Whether I'm building a data model or building a life, I need to see the bird's-eye view first
 - I love mixing seemingly unrelated things. Different cultures, disciplines, and perspectives are where my best ideas come from
-- Fun fact: at UP we don't move a tassel at graduation. We wear a sablay and shift it from right to left
 
 ## Toolbox
 
